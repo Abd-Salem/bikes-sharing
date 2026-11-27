@@ -2,7 +2,7 @@
 
 An interactive dashboard and notebook that explain when, who and why people rent bikes, using 17,379 hourly records from the UCI Bike Sharing Dataset (Washington D.C., 2011 to 2012). This is an analysis project, with no predictive modeling.
 
-**Live app:** [https://your-app-name.streamlit.app](https://bikes-sharing-dfcfgscrqetj7nz24xxhsu.streamlit.app/)
+**Live app:** [Bikes Sharing](https://bikes-sharing-dfcfgscrqetj7nz24xxhsu.streamlit.app/)
 
 ## Key numbers
 
